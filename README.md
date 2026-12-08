@@ -92,14 +92,14 @@ The images below are **placeholders**. Replace each with a real screenshot (save
 <table>
   <tr>
     <td width="50%"><b>Overview</b><br><img src="images/overview.PNG" alt="Placeholder for an Overview screenshot"></td>
-    <td width="50%"><b>Customize</b><br><img src="images/placeholder-customize.svg" alt="Placeholder for a Customize screenshot"></td>
+    <td width="50%"><b>Customize</b><br><img src="images/customize.PNG" alt="Placeholder for a Customize screenshot"></td>
   </tr>
   <tr>
-    <td width="50%"><b>Personality studio</b><br><img src="images/placeholder-personality.svg" alt="Placeholder for a Personality studio screenshot"></td>
-    <td width="50%"><b>Animations</b><br><img src="images/placeholder-animations.svg" alt="Placeholder for an Animations screenshot"></td>
+    <td width="50%"><b>Personality studio</b><br><img src="images/personality.PNG" alt="Placeholder for a Personality studio screenshot"></td>
+    <td width="50%"><b>Animations</b><br><img src="images/animations.PNG" alt="Placeholder for an Animations screenshot"></td>
   </tr>
   <tr>
-    <td colspan="2"><b>Demo</b><br><img src="images/placeholder-demo.svg" alt="Placeholder for a demo GIF or video"></td>
+    <td colspan="2"><b>Demo</b><br><img src="images/demo.PNG" alt="Placeholder for a demo GIF or video"></td>
   </tr>
 </table>
 
