@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" role="img" aria-labelledby="t d">
+<title id="t">Drop it. It falls. It lands.</title>
+<desc id="d">Animated illustration. A cursor lets go of the companion, which falls to the bottom of the screen, lands with a whoa, then walks away.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14183f"/><stop offset="1" stop-color="#2d2570"/></linearGradient>
+  <clipPath id="clip"><rect width="860" height="320" rx="22"/></clipPath>
+</defs>
+<style>
+text{font-family:'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif}
+.star{animation:twinkle 3.4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.9}50%{opacity:.2}}
+.bobber{animation:bob .5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+.legL,.legR,.armL,.armR{transform-box:fill-box;transform-origin:50% 8%}
+.legL{animation:swingA .5s ease-in-out infinite alternate}
+.legR{animation:swingB .5s ease-in-out infinite alternate}
+.armL{animation:swingB .5s ease-in-out infinite alternate}
+.armR{animation:swingA .5s ease-in-out infinite alternate}
+@keyframes swingA{from{transform:rotate(-20deg)}to{transform:rotate(20deg)}}
+@keyframes swingB{from{transform:rotate(20deg)}to{transform:rotate(-20deg)}}
+.blink{transform-box:fill-box;transform-origin:50% 50%;animation:blink 4.2s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.ahoge{transform-box:fill-box;transform-origin:20% 100%;animation:sway 2.4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(8deg)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+
+.pos{animation:drop 10s linear infinite}
+@keyframes drop{
+  0%{transform:translate(0,-135px);opacity:0}
+  3%{transform:translate(0,-135px);opacity:1}
+  22%{transform:translate(0,-135px);animation-timing-function:cubic-bezier(.55,0,1,.45)}
+  40%{transform:translate(0,0)}
+  58%{transform:translate(0,0)}
+  92%{transform:translate(260px,0);opacity:1}
+  96%{transform:translate(260px,0);opacity:0}
+  100%{transform:translate(0,-135px);opacity:0}
+}
+.squash{transform-box:fill-box;transform-origin:50% 100%;animation:squash 10s linear infinite}
+@keyframes squash{
+  0%,22%{transform:scale(1,1)}
+  39%{transform:scale(.94,1.07)}
+  40.5%{transform:scale(1.22,.78)}
+  44%{transform:scale(.95,1.06)}
+  48%,100%{transform:scale(1,1)}
+}
+.facingR{transform-box:fill-box}
+.armsDown{animation:down 10s step-end infinite}
+.armsUp{animation:up 10s step-end infinite;opacity:0}
+@keyframes down{0%{opacity:0}40%{opacity:1}}
+@keyframes up{0%{opacity:1}40%{opacity:0}}
+.smile{animation:smile 10s step-end infinite}
+.mouthO{animation:mo 10s step-end infinite}
+@keyframes smile{0%{opacity:0}40%{opacity:1}}
+@keyframes mo{0%{opacity:1}40%{opacity:0}}
+.bubble{transform-box:fill-box;transform-origin:20% 100%;animation:say 10s linear infinite}
+@keyframes say{0%,39.5%{opacity:0;transform:scale(.4)}42%{opacity:1;transform:scale(1.12)}44%,56%{opacity:1;transform:scale(1)}60%,100%{opacity:0;transform:scale(.9)}}
+.grab{animation:grab 10s ease-in-out infinite}
+@keyframes grab{0%{opacity:0;transform:translate(26px,-6px)}4%,21%{opacity:1;transform:translate(0,0)}27%{opacity:0;transform:translate(60px,-40px)}100%{opacity:0}}
+.dust{animation:dust 10s linear infinite;opacity:0}
+@keyframes dust{0%,40%{opacity:0;transform:scale(.3)}42%{opacity:.8;transform:scale(1)}52%,100%{opacity:0;transform:scale(1.6)}}
+.legL,.legR{animation-duration:.4s}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="860" height="320" fill="url(#bg)"/>
+  <circle class="star" cx="533" cy="144" r="1" fill="#d9d2ff" style="animation-delay:2.5s"/>
+<circle class="star" cx="662" cy="55" r="1" fill="#d9d2ff" style="animation-delay:2.7s"/>
+<circle class="star" cx="105" cy="94" r="1.4" fill="#d9d2ff" style="animation-delay:1.1s"/>
+<circle class="star" cx="96" cy="55" r="1.4" fill="#d9d2ff" style="animation-delay:1.2s"/>
+<circle class="star" cx="163" cy="166" r="2.2" fill="#d9d2ff" style="animation-delay:0.5s"/>
+<circle class="star" cx="680" cy="35" r="2.2" fill="#d9d2ff" style="animation-delay:0.4s"/>
+<circle class="star" cx="11" cy="167" r="1.4" fill="#d9d2ff" style="animation-delay:2.3s"/>
+<circle class="star" cx="817" cy="40" r="1.4" fill="#d9d2ff" style="animation-delay:0.9s"/>
+<circle class="star" cx="818" cy="107" r="1.4" fill="#d9d2ff" style="animation-delay:0.5s"/>
+<circle class="star" cx="824" cy="45" r="2.2" fill="#d9d2ff" style="animation-delay:0.9s"/>
+<circle class="star" cx="313" cy="40" r="1.4" fill="#d9d2ff" style="animation-delay:0.8s"/>
+<circle class="star" cx="289" cy="157" r="1" fill="#d9d2ff" style="animation-delay:1.8s"/>
+<circle class="star" cx="604" cy="22" r="1.8" fill="#d9d2ff" style="animation-delay:2.5s"/>
+<circle class="star" cx="414" cy="67" r="2.2" fill="#d9d2ff" style="animation-delay:1.4s"/>
+<circle class="star" cx="158" cy="56" r="1" fill="#d9d2ff" style="animation-delay:2.8s"/>
+<circle class="star" cx="310" cy="83" r="2.2" fill="#d9d2ff" style="animation-delay:1.1s"/>
+<circle class="star" cx="496" cy="12" r="1" fill="#d9d2ff" style="animation-delay:2.1s"/>
+<circle class="star" cx="534" cy="182" r="1" fill="#d9d2ff" style="animation-delay:2.3s"/>
+<circle class="star" cx="791" cy="180" r="1.8" fill="#d9d2ff" style="animation-delay:1.5s"/>
+<circle class="star" cx="760" cy="55" r="2.2" fill="#d9d2ff" style="animation-delay:0.3s"/>
+<circle class="star" cx="639" cy="154" r="1.8" fill="#d9d2ff" style="animation-delay:0.1s"/>
+<circle class="star" cx="804" cy="26" r="1.8" fill="#d9d2ff" style="animation-delay:1.5s"/>
+  <text x="40" y="62" font-size="30" font-weight="800" fill="#fff">Drop it. It falls. It lands.</text>
+  <text x="42" y="92" font-size="14.5" fill="#b9b4e8">Gravity is on by default. After a long drop it lands</text>
+  <text x="42" y="113" font-size="14.5" fill="#b9b4e8">with a "whoa!", then strolls along the bottom of your screen.</text>
+  <rect x="0" y="282" width="860" height="38" fill="#0c1030"/>
+  <rect x="0" y="282" width="860" height="2" fill="#ffffff2a"/>
+  <g transform="translate(520 282)">
+    <g class="pos">
+      <g class="squash">
+<g class="chibi ">
+  <ellipse cx="0" cy="3" rx="30" ry="5" fill="#000" opacity=".28"/>
+  <g class="bobber">
+    <g class="legs">
+      <g class="legL"><rect x="-14" y="-30" width="9" height="26" rx="4.5" fill="#f6f2ff" stroke="#2b2366" stroke-width="2"/><ellipse cx="-9" cy="-2" rx="10" ry="5.5" fill="#3a3166" stroke="#2b2366" stroke-width="2"/></g>
+      <g class="legR"><rect x="5" y="-30" width="9" height="26" rx="4.5" fill="#f6f2ff" stroke="#2b2366" stroke-width="2"/><ellipse cx="9" cy="-2" rx="10" ry="5.5" fill="#3a3166" stroke="#2b2366" stroke-width="2"/></g>
+    </g>
+    <path d="M-17 -46 L17 -46 L24 -27 L-24 -27 Z" fill="#5d50ae" stroke="#2b2366" stroke-width="2" stroke-linejoin="round"/>
+    <rect x="-15" y="-66" width="30" height="26" rx="11" fill="#a99aff" stroke="#2b2366" stroke-width="2"/>
+    <g class="armsDown">
+      <g class="armL"><rect x="-21" y="-62" width="8" height="22" rx="4" fill="#a99aff" stroke="#2b2366" stroke-width="2"/><circle cx="-17" cy="-38" r="5" fill="#ffe1d3" stroke="#2b2366" stroke-width="2"/></g>
+      <g class="armR"><rect x="13" y="-62" width="8" height="22" rx="4" fill="#a99aff" stroke="#2b2366" stroke-width="2"/><circle cx="17" cy="-38" r="5" fill="#ffe1d3" stroke="#2b2366" stroke-width="2"/></g>
+    </g>
+    <g class="armsUp" opacity="0">
+      <line x1="-16" y1="-60" x2="-48" y2="-106" stroke="#2b2366" stroke-width="13" stroke-linecap="round"/><line x1="-16" y1="-60" x2="-48" y2="-106" stroke="#a99aff" stroke-width="8.5" stroke-linecap="round"/><circle cx="-50" cy="-110" r="6" fill="#ffe1d3" stroke="#2b2366" stroke-width="2"/>
+      <line x1="16" y1="-60" x2="48" y2="-106" stroke="#2b2366" stroke-width="13" stroke-linecap="round"/><line x1="16" y1="-60" x2="48" y2="-106" stroke="#a99aff" stroke-width="8.5" stroke-linecap="round"/><circle cx="50" cy="-110" r="6" fill="#ffe1d3" stroke="#2b2366" stroke-width="2"/>
+    </g>
+    <path d="M-9 -64 L0 -60 L-9 -56 Z M9 -64 L0 -60 L9 -56 Z" fill="#ff9fc0" stroke="#2b2366" stroke-width="1.6" stroke-linejoin="round"/>
+    <g class="head">
+      <ellipse cx="0" cy="-88" rx="37" ry="33" fill="#4b3f80" stroke="#2b2366" stroke-width="2.4"/>
+      <path class="ahoge" d="M3 -118 Q14 -138 24 -131 Q12 -126 9 -116 Z" fill="#4b3f80" stroke="#2b2366" stroke-width="2"/>
+      <ellipse cx="0" cy="-85" rx="31" ry="28" fill="#ffe1d3" stroke="#2b2366" stroke-width="2.4"/>
+      <path d="M-33 -88 Q-33 -118 0 -118 Q33 -118 33 -88 Q22 -102 14 -100 Q8 -92 0 -102 Q-8 -92 -14 -100 Q-22 -102 -33 -88 Z" fill="#4b3f80" stroke="#2b2366" stroke-width="2.2" stroke-linejoin="round"/>
+      <rect x="-40" y="-92" width="11" height="34" rx="5.5" fill="#4b3f80" stroke="#2b2366" stroke-width="2"/>
+      <rect x="29" y="-92" width="11" height="34" rx="5.5" fill="#4b3f80" stroke="#2b2366" stroke-width="2"/>
+      <g class="blink"><ellipse cx="-12" cy="-81" rx="7" ry="9" fill="#7f6fe0" stroke="#2b2366" stroke-width="1.6"/><ellipse cx="-12" cy="-80" rx="3.6" ry="5" fill="#241d3d"/><circle cx="-10" cy="-84" r="2.2" fill="#fff"/></g>
+      <g class="blink"><ellipse cx="12" cy="-81" rx="7" ry="9" fill="#7f6fe0" stroke="#2b2366" stroke-width="1.6"/><ellipse cx="12" cy="-80" rx="3.6" ry="5" fill="#241d3d"/><circle cx="14" cy="-84" r="2.2" fill="#fff"/></g>
+      <ellipse cx="-22" cy="-70" rx="5.5" ry="3" fill="#ff9fb2" opacity=".6"/><ellipse cx="22" cy="-70" rx="5.5" ry="3" fill="#ff9fb2" opacity=".6"/>
+      <path class="smile" d="M-5 -67 Q0 -62 5 -67" fill="none" stroke="#b0576e" stroke-width="2.2" stroke-linecap="round"/>
+      <ellipse class="mouthO" cx="0" cy="-65" rx="4" ry="5" fill="#7a2f46" opacity="0"/>
+    </g>
+  </g>
+</g></g>
+      <g transform="translate(34 -132)"><g class="bubble"><path d="M0 0 h58 a10 10 0 0 1 10 10 v14 a10 10 0 0 1 -10 10 h-34 l-12 12 l2 -12 h-14 a10 10 0 0 1 -10 -10 v-14 a10 10 0 0 1 10 -10 z" transform="translate(-10 -6)" fill="#fff" stroke="#2b2366" stroke-width="2"/><text x="24" y="19" font-size="15" font-weight="700" text-anchor="middle" fill="#2b2366">whoa!</text></g></g>
+    </g>
+    <g class="dust"><ellipse cx="-34" cy="-4" rx="14" ry="5" fill="#d9d2ff"/><ellipse cx="34" cy="-4" rx="14" ry="5" fill="#d9d2ff"/></g>
+  </g>
+  <g transform="translate(556 96)"><g class="grab"><g class="c2"><path d="M0 0 L0 24 L6 18 L10 27 L14 25 L10 16 L18 16 Z" fill="#fff" stroke="#2b2366" stroke-width="2" stroke-linejoin="round"/></g></g></g>
+</g>
+</svg>
