@@ -91,7 +91,7 @@ The images below are **placeholders**. Replace each with a real screenshot (save
 
 <table>
   <tr>
-    <td width="50%"><b>Overview</b><br><img src="images/placeholder-overview.svg" alt="Placeholder for an Overview screenshot"></td>
+    <td width="50%"><b>Overview</b><br><img src="images/overview.PNG" alt="Placeholder for an Overview screenshot"></td>
     <td width="50%"><b>Customize</b><br><img src="images/placeholder-customize.svg" alt="Placeholder for a Customize screenshot"></td>
   </tr>
   <tr>
