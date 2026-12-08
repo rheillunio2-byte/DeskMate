@@ -1,0 +1,93 @@
+{
+  "name": "deskmate",
+  "version": "0.8.0",
+  "private": true,
+  "description": "A little life on your desktop: a customizable animated desktop companion.",
+  "main": "out/main/index.js",
+  "dependencies": {},
+  "scripts": {
+    "predev": "node scripts/ensure-electron.cjs",
+    "dev": "electron-vite dev",
+    "typecheck": "tsc --noEmit",
+    "build": "electron-vite build",
+    "prepreview": "node scripts/ensure-electron.cjs",
+    "preview": "electron-vite preview",
+    "prepackage": "node scripts/ensure-electron.cjs",
+    "package": "npm run build && electron-builder --publish never",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "package:dir": "npm run build && electron-builder --dir --publish never"
+  },
+  "devDependencies": {
+    "@pixiv/three-vrm": "^3.0.0",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@types/three": "^0.171.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^3.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.171.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.5",
+    "vitest": "^2.1.8",
+    "zustand": "^5.0.2"
+  },
+  "build": {
+    "appId": "com.retl.deskmate",
+    "productName": "DeskMate",
+    "copyright": "Copyright \u00a9 2026 DeskMate contributors",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "electronDist": "node_modules/electron/dist",
+    "asar": true,
+    "npmRebuild": false,
+    "files": [
+      "out/**/*",
+      "assets/**/*",
+      "package.json",
+      "!**/*.map"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "DeskMate",
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "${productName}-Setup-${version}.${ext}"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.entertainment"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "category": "Utility",
+      "icon": "build/icon.png"
+    }
+  },
+  "author": "DeskMate contributors"
+}
