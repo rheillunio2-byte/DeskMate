@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-label="Placeholder: Personality studio">
+<rect width="760" height="440" rx="18" fill="#12163a"/>
+<rect x="10" y="10" width="740" height="420" rx="12" fill="none" stroke="#7f6fe0" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="380.0" y="194.0" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="15" letter-spacing="3" text-anchor="middle" fill="#a99aff">PLACEHOLDER</text>
+<text x="380.0" y="232.0" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#fff">Personality studio</text>
+<text x="380.0" y="266.0" font-family="'Segoe UI',system-ui,-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="14" text-anchor="middle" fill="#a9a6c9">Replace with a real screenshot: images/personality.png</text>
+</svg>
